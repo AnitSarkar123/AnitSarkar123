@@ -76,7 +76,7 @@
 
 ## 🏆 GitHub Trophies
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=AnitSarkar123" alt="AnitSarkar123" /></a> </p>
+[![trophy](https://github-profile-trophy.vercel.app/?username=AnitSarkar123&theme=onedark)](https://github.com/AnitSarkar123/github-profile-trophy)
 
 
 ### ✍️ Random Dev Quote
